@@ -1,50 +1,90 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Sudoku Game Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. User Experience First
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+Every feature must enhance the player's experience; Game mechanics must be intuitive and accessible; Performance optimizations must not compromise usability; Mobile-first responsive design is mandatory.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### II. Security & Privacy
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+All user data stays in browser localStorage; No personal information collection; Session-based game state isolation; HTTPS enforcement in production; Content Security Policy implementation required.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### III. Performance Standards
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+Page load time under 2 seconds; Real-time validation response under 100ms; Progressive Web App capabilities; Optimized assets with compression; CDN utilization for global performance.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### IV. Code Quality
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+Vanilla JavaScript preferred over frameworks; Modular architecture with clear separation; Comprehensive error handling; Consistent coding standards; Regular dependency updates.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### V. Deployment & Infrastructure
+
+Docker containerization mandatory; AWS Elastic Beanstalk for production; Cloudflare CDN integration; Automated deployment pipelines; Environment-specific configurations.
+
+## Technology Stack Requirements
+
+### Frontend
+
+- HTML5 semantic markup
+- CSS3 with Flexbox/Grid
+- Vanilla JavaScript (ES6+)
+- Progressive Web App features
+- Accessibility compliance (WCAG 2.1)
+
+### Backend
+
+- Node.js runtime
+- Express.js framework
+- CORS enabled
+- Compression middleware
+- Security headers implementation
+
+### Infrastructure
+
+- Docker containerization
+- AWS EC2 deployment
+- Cloudflare CDN
+- SSL/TLS termination
+- Environment variable configuration
+
+## Development Workflow
+
+### Version Management
+
+- Semantic versioning (MAJOR.MINOR.PATCH)
+- Automated version bumping via scripts
+- Git tag creation for releases
+- Build-time version injection
+
+### Quality Gates
+
+- Pre-deployment build optimization
+- Asset minification and compression
+- Security header validation
+- Performance benchmarking
+- Cross-browser compatibility testing
+
+### Deployment Process
+
+- Docker image building
+- Container registry push
+- AWS Elastic Beanstalk deployment
+- Health check validation
+- Rollback capability maintenance
+
+## General Web Development Principles
+
+- Accessibility first: semantic HTML, minimal ARIA, keyboard navigation, sufficient color contrast.
+- Progressive enhancement: core features work without JavaScript; graceful degradation for non-critical features.
+- Security by default: validate and sanitize inputs, escape outputs, least-privilege configs, monitor OWASP Top 10.
+- Performance culture: track Core Web Vitals (LCP, INP, CLS), inline critical CSS, defer non-critical JS, effective caching.
+- Reliability: idempotent endpoints where possible, timeouts and retries, graceful handling of network failures.
+- Observability: structured server logs, health checks, uptime monitoring, and error tracking.
+- Maintainability: small composable modules, clear naming, consistent code style, concise documentation.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution supersedes all other development practices. All code changes must align with these principles. Performance regressions require justification and approval. Security vulnerabilities must be addressed immediately.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.1.0 | **Ratified**: 2025-09-25 | **Last Amended**: 2025-09-25
